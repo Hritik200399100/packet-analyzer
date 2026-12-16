@@ -21,7 +21,7 @@ A Python packet-capture and traffic-analysis tool for **authorized local labs**.
 ## Setup on Kali Linux
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/packet-analyzer.git
+git clone https://github.com/Hritik200399100/packet-analyzer.git
 cd packet-analyzer
 python3 -m venv .venv
 source .venv/bin/activate
