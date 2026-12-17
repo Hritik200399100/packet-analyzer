@@ -1,5 +1,7 @@
 # Scapy Packet Analyzer
 
+[![Packet Analyzer CI](https://github.com/Hritik200399100/packet-analyzer/actions/workflows/tests.yml/badge.svg)](https://github.com/Hritik200399100/packet-analyzer/actions/workflows/tests.yml)
+
 A Python packet-capture and traffic-analysis tool for **authorized local labs**. Built with Scapy, it captures packets from a selected network interface, identifies common protocols, groups TCP/UDP conversations, and exports JSON, CSV, and PCAP files.
 
 ## Features
